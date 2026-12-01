@@ -1,14 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<head>
+
 <meta name="google-site-verification" content="KK7R5533RYymiMwPOupM-jaBBqXz5uad069qOrwiQK4" />
 
 <meta charset="UTF-8">
 
-<title>GOD OF MOVIES</title>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GOD OF MOVIES | PREMIUM</title>
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -34,40 +38,61 @@ header {
     border-bottom: 2px solid #e50914;
 }
 
-header h1 {
-    color: #e50914;
-    font-size: 25px;
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-header h1 span {
-    color: #ffcc55;
+.logo-icon {
+    background: #e50914;
+    color: white;
+    padding: 12px;
+    font-size: 25px;
+    font-weight: bold;
+    border-radius: 8px;
 }
+
+.logo h1 {
+    font-size: 22px;
+    color: white;
+}
+
+.logo span {
+    color: #e50914;
+}
+
+/* NAVIGATION */
 
 nav a {
     color: white;
     text-decoration: none;
     margin: 10px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 nav a:hover {
     color: #e50914;
 }
 
-header input {
-    padding: 10px;
+/* SEARCH */
+
+.search-box {
+    padding: 12px;
     background: #222;
     border: 1px solid #444;
+    border-radius: 20px;
     color: white;
-    border-radius: 5px;
 }
 
 /* HERO */
 
 .hero {
-    height: 450px;
+    min-height: 450px;
     background:
-    linear-gradient(to right, #000, transparent),
+    linear-gradient(90deg, #080808 10%, transparent),
     url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
     center/cover;
 
@@ -76,50 +101,45 @@ header input {
     padding: 50px;
 }
 
-.hero-content h2 {
-    color: #ffcc55;
+.hero h1 {
+    font-size: 45px;
+    color: #e50914;
     margin-bottom: 15px;
 }
 
-.hero-content h1 {
-    font-size: 40px;
-    margin-bottom: 15px;
-}
-
-.hero-content p {
+.hero p {
     color: #ddd;
     margin-bottom: 25px;
 }
 
-.btn {
+.hero-btn {
     background: #e50914;
-    padding: 13px 25px;
     color: white;
-    text-decoration: none;
-    border-radius: 5px;
-    transition: 0.3s;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
 }
 
-.btn:hover {
-    background: #ffcc55;
-    color: black;
-}
-
-/* MOVIES */
+/* SECTIONS */
 
 .section {
     padding: 40px 5%;
 }
 
 .section h2 {
-    margin-bottom: 25px;
     border-left: 5px solid #e50914;
     padding-left: 12px;
+    margin-bottom: 25px;
 }
+
+/* MOVIE GRID */
 
 .movie-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    grid-template-columns:
+    repeat(auto-fit, minmax(170px, 1fr));
     gap: 25px;
 }
 
@@ -127,8 +147,7 @@ header input {
     background: #151515;
     border-radius: 10px;
     overflow: hidden;
-    transition: 0.3s;
-    cursor: pointer;
+    transition: .3s;
 }
 
 .movie-card:hover {
@@ -138,7 +157,7 @@ header input {
 
 .movie-card img {
     width: 100%;
-    height: 260px;
+    height: 250px;
     object-fit: cover;
 }
 
@@ -148,12 +167,28 @@ header input {
 }
 
 .movie-card p {
-    padding: 0 12px 15px;
+    padding: 0 12px 12px;
     color: #aaa;
 }
 
-.description {
-    color: #aaa;
+/* DOWNLOAD BUTTON */
+
+.download-btn {
+    display: block;
+    margin: 10px;
+    padding: 12px;
+    background: linear-gradient(45deg, #e50914, #ff3d3d);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.download-btn:hover {
+    background: #ffcc55;
+    color: black;
 }
 
 /* FOOTER */
@@ -161,18 +196,13 @@ header input {
 footer {
     background: #111;
     text-align: center;
-    padding: 30px;
+    padding: 35px;
     border-top: 2px solid #e50914;
 }
 
 footer h2 {
     color: #e50914;
     margin-bottom: 15px;
-}
-
-footer p {
-    color: #aaa;
-    margin: 8px;
 }
 
 /* MOBILE */
@@ -183,17 +213,12 @@ footer p {
         flex-direction: column;
     }
 
-    nav a {
-        display: inline-block;
-    }
-
     .hero {
-        height: 350px;
         padding: 25px;
     }
 
-    .hero-content h1 {
-        font-size: 28px;
+    .hero h1 {
+        font-size: 30px;
     }
 
 }
@@ -205,70 +230,134 @@ footer p {
 
 <header>
 
-<div class="logo">logo.png</div>
+    <div class="logo">
+        <div class="logo-icon">G</div>
 
-<input type="text" class="search"
-placeholder="Search Movies..."
-id="search">
+        <h1>GOD <span>OF MOVIES</span></h1>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#trending">Trending</a>
+        <a href="#movies">Movies</a>
+        <a href="#series">Series</a>
+    </nav>
+
+    <input
+    type="text"
+    class="search-box"
+    id="search"
+    placeholder="Search Movies...">
 
 </header>
 
+<!-- HERO -->
+
 <section class="hero">
 
-<h1>WELCOME TO GOD OF MOVIES</h1>
+    <div>
+        <h1>GOD OF MOVIES</h1>
 
-<p>Discover Your Favourite Movies</p>
+        <p>
+            ENTER THE WORLD OF UNLIMITED ENTERTAINMENT.
+        </p>
+
+        <button class="hero-btn"
+        onclick="document.getElementById('movies').scrollIntoView()">
+            EXPLORE NOW
+        </button>
+    </div>
 
 </section>
 
-<h2 style="padding:25px;">🔥 POPULAR MOVIES</h2>
+<!-- TRENDING -->
 
-<div class="movies" id="movies">
+<section class="section" id="trending">
 
-<div class="movie">
+    <h2>🔥 TRENDING MOVIES</h2>
 
-<img src="spiderman.jpg">
+    <div class="movie-container">
 
-<h3>SPIDER MAN BRAND NEW DAY</h3>
+        <div class="movie-card">
 
-<a href="https://loadedfiles.net/262263e5113c730d/Spider.Man.Brand.New.Day.2026.540p.X265.AAC.[9jaRocks.Com].mkv" target="_blank">
-DOWNLOAD
-</a>
+            <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg">
 
-</div>
+            <h3>Oppenheimer</h3>
 
+            <p>2023 | IMAX</p>
 
+            <a href="downloads/oppenheimer.mp4"
+            class="download-btn" download>
+                ⬇ DOWNLOAD
+            </a>
 
+        </div>
 
-<div class="movie">
-<img src="Saiyaara_Poster.jpg">
-<h3>Movie One</h3>
-<a href="https://loadedfiles.net/405132a5733a9d67/Saiyaara.2025.540p.x265.AAC.[9jaRocks.Com].mkv">DOWNLOAD</a>
-</div>
+        <div class="movie-card">
 
-<div class="movie">
-<img src="https://placehold.co/300x400/222/fff?text=Movie+2">
-<h3>Movie Two</h3>
-<a href="https://example.com" target="_blank">DOWNLOAD</a>
-</div>
+            <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg">
 
-<div class="movie">
-<img src="https://placehold.co/300x400/222/fff?text=Movie+3">
-<h3>Movie Three</h3>
-<a href="https://example.com" target="_blank">DOWNLOAD</a>
-</div>
+            <h3>Dune</h3>
 
-<div class="movie">
-<img src="https://placehold.co/300x400/222/fff?text=Movie+4">
-<h3>Movie Four</h3>
-<a href="https://example.com" target="_blank">DOWNLOAD</a>
-</div>
+            <p>2021 | Sci-Fi</p>
 
-</div>
+            <a href="downloads/dune.mp4"
+            class="download-btn" download>
+                ⬇ DOWNLOAD
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LATEST MOVIES -->
+
+<section class="section" id="movies">
+
+    <h2>🎬 LATEST MOVIES</h2>
+
+    <div class="movie-container">
+
+        <div class="movie-card">
+
+            <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg">
+
+            <h3>Interstellar</h3>
+
+            <p>2014 | Adventure</p>
+
+            <a href="downloads/interstellar.mp4"
+            class="download-btn" download>
+                ⬇ DOWNLOAD
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERIES -->
+
+<section class="section" id="series">
+
+    <h2>📺 TV SERIES</h2>
+
+    <p>DISCOVER YOUR FAVORITE SERIES.</p>
+
+</section>
+
+<!-- FOOTER -->
 
 <footer>
 
-<p>© 2026 GOD OF MOVIES | All Rights Reserved</p>
+    <h2>GOD OF MOVIES</h2>
+
+    <p>YOUR WORLD OF ENTERTAINMENT</p>
+
+    <p>© 2026 GOD OF MOVIES</p>
 
 </footer>
 
@@ -278,17 +367,18 @@ const search = document.getElementById("search");
 
 search.addEventListener("input", function() {
 
-let value = search.value.toLowerCase();
+    let value = search.value.toLowerCase();
 
-let movies = document.querySelectorAll(".movie");
+    document.querySelectorAll(".movie-card")
+    .forEach(movie => {
 
-movies.forEach(function(movie) {
+        let title = movie.querySelector("h3")
+        .textContent.toLowerCase();
 
-let name = movie.querySelector("h3").innerText.toLowerCase();
+        movie.style.display =
+        title.includes(value) ? "block" : "none";
 
-movie.style.display = name.includes(value) ? "block" : "none";
-
-});
+    });
 
 });
 
