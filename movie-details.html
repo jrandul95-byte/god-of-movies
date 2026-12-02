@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Details | GOD OF MOVIES</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .movie-details-page {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            padding: 60px 7%;
+            align-items: center;
+        }
+
+        .details-poster {
+            width: 280px;
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 0 20px red;
+        }
+
+        .details-info {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .details-info h1 {
+            color: #ffcc55;
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .details-info p {
+            color: #ccc;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            color: white;
+            background: #e50914;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <span>G</span> GOD OF MOVIES
+    </div>
+
+    <a href="index.html" class="back-btn">← HOME</a>
+</header>
+
+<main class="movie-details-page">
+
+    <img id="moviePoster"
+         class="details-poster"
+         src="https://placehold.co/300x450/111111/ffcc55?text=Movie">
+
+    <div class="details-info">
+
+        <h1 id="movieTitle">Movie Title</h1>
+
+        <p id="movieInfo">Movie information loading...</p>
+
+        <a href="index.html" class="back-btn">
+            ← BACK TO MOVIES
+        </a>
+
+    </div>
+
+</main>
+
+<footer>
+    <h2>GOD OF MOVIES</h2>
+    <p>YOUR MOVIE WORLD</p>
+</footer>
+
+<script>
+
+    const params = new URLSearchParams(window.location.search);
+
+    const title = params.get("title");
+    const poster = params.get("poster");
+    const info = params.get("info");
+
+    document.getElementById("movieTitle").textContent =
+        title || "Movie Not Found";
+
+    document.getElementById("movieInfo").textContent =
+        info || "Movie information coming soon.";
+
+    if (poster) {
+        document.getElementById("moviePoster").src = poster;
+    }
+
+    document.title = (title || "Movie Details") + " | GOD OF MOVIES";
+
+</script>
+
+</body>
+</html>

@@ -6,349 +6,170 @@
 <meta charset="UTF-8">
 
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>GOD OF MOVIES | PREMIUM</title>
+<title>GOD OF MOVIES</title>
 
-<style>
+<meta name="description"
+content="GOD OF MOVIES - Explore movie information, TV series, anime and entertainment updates.">
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<meta name="keywords"
+content="GOD OF MOVIES, movies, TV series, anime, entertainment">
 
-body {
-    background: #080808;
-    color: white;
-    font-family: Arial, sans-serif;
-}
+<meta name="author" content="GOD OF MOVIES">
+<link rel="stylesheet" href="style.css">
 
-/* HEADER */
-
-header {
-    background: #111;
-    padding: 20px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    border-bottom: 2px solid #e50914;
-}
-
-/* LOGO */
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.logo-icon {
-    background: #e50914;
-    color: white;
-    padding: 12px;
-    font-size: 25px;
-    font-weight: bold;
-    border-radius: 8px;
-}
-
-.logo h1 {
-    font-size: 22px;
-    color: white;
-}
-
-.logo span {
-    color: #e50914;
-}
-
-/* NAVIGATION */
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-    transition: .3s;
-}
-
-nav a:hover {
-    color: #e50914;
-}
-
-/* SEARCH */
-
-.search-box {
-    padding: 12px;
-    background: #222;
-    border: 1px solid #444;
-    border-radius: 20px;
-    color: white;
-}
-
-/* HERO */
-
-.hero {
-    min-height: 450px;
-    background:
-    linear-gradient(90deg, #080808 10%, transparent),
-    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
-    center/cover;
-
-    display: flex;
-    align-items: center;
-    padding: 50px;
-}
-
-.hero h1 {
-    font-size: 45px;
-    color: #e50914;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    color: #ddd;
-    margin-bottom: 25px;
-}
-
-.hero-btn {
-    background: #e50914;
-    color: white;
-    padding: 15px 30px;
-    border: none;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-/* SECTIONS */
-
-.section {
-    padding: 40px 5%;
-}
-
-.section h2 {
-    border-left: 5px solid #e50914;
-    padding-left: 12px;
-    margin-bottom: 25px;
-}
-
-/* MOVIE GRID */
-
-.movie-container {
-    display: grid;
-    grid-template-columns:
-    repeat(auto-fit, minmax(170px, 1fr));
-    gap: 25px;
-}
-
-.movie-card {
-    background: #151515;
-    border-radius: 10px;
-    overflow: hidden;
-    transition: .3s;
-}
-
-.movie-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 0 15px #e50914;
-}
-
-.movie-card img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-}
-
-.movie-card h3 {
-    padding: 12px;
-    color: #ffcc55;
-}
-
-.movie-card p {
-    padding: 0 12px 12px;
-    color: #aaa;
-}
-
-/* DOWNLOAD BUTTON */
-
-.download-btn {
-    display: block;
-    margin: 10px;
-    padding: 12px;
-    background: linear-gradient(45deg, #e50914, #ff3d3d);
-    color: white;
-    text-align: center;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 6px;
-    transition: .3s;
-}
-
-.download-btn:hover {
-    background: #ffcc55;
-    color: black;
-}
-
-/* FOOTER */
-
-footer {
-    background: #111;
-    text-align: center;
-    padding: 35px;
-    border-top: 2px solid #e50914;
-}
-
-footer h2 {
-    color: #e50914;
-    margin-bottom: 15px;
-}
-
-/* MOBILE */
-
-@media(max-width: 768px) {
-
-    header {
-        flex-direction: column;
-    }
-
-    .hero {
-        padding: 25px;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-
-}
-.download-btn {
-    display: inline-block;
-    background: #e50914;
-    color: white;
-    padding: 12px 20px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 10px;
-}
-
-.download-btn:hover {
-    background: #ffcc55;
-    color: black;
-}
-
-</style>
 </head>
 
 <body>
 
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>WELCOME TO GOD OF MOVIES</h1>
+
+        <h2>YOUR ULTIMATE ENTERTAINMENT WORLD</h2>
+
+        <p>
+        Discover Movies, TV Series and Anime
+        in one place.
+        </p>
+
+        <a href="#movies" class="main-btn">
+        EXPLORE NOW
+        </a>
+
+    </div>
+
+</section>
+<!-- HEADER -->
+
 <header>
 
     <div class="logo">
-        <div class="logo-icon">G</div>
-
-        <h1>GOD <span>OF MOVIES</span></h1>
+        <span>G</span> GOD OF MOVIES
     </div>
 
     <nav>
-        <a href="#">Home</a>
-        <a href="#trending">Trending</a>
-        <a href="#movies">Movies</a>
-        <a href="#series">Series</a>
+
+        <div class="nav-item">
+            <a href="#home">HOME</a>
+        </div>
+
+        <div class="nav-item">
+            <a href="#movies">MOVIES ▾</a>
+            <div class="dropdown-menu">
+                <a href="#movies">All Movies</a>
+                <a href="#">Latest Movies</a>
+                <a href="#">Trending Movies</a>
+                <a href="#">Top Rated</a>
+            </div>
+        </div>
+
+        <div class="nav-item">
+            <a href="#series">TV SERIES ▾</a>
+            <div class="dropdown-menu">
+                <a href="#series">All Series</a>
+                <a href="#">Korean Series</a>
+                <a href="#">English Series</a>
+                <a href="#">Japanese Series</a>
+            </div>
+        </div>
+
+        <div class="nav-item">
+            <a href="#anime">ANIME ▾</a>
+            <div class="dropdown-menu">
+                <a href="#anime">All Anime</a>
+                <a href="#">Action Anime</a>
+                <a href="#">Adventure Anime</a>
+                <a href="#">Romance Anime</a>
+            </div>
+        </div>
+
+        <div class="nav-item">
+            <a href="#categories">CATEGORIES ▾</a>
+            <div class="dropdown-menu">
+                <a href="#">Action</a>
+                <a href="#">Comedy</a>
+                <a href="#">Horror</a>
+                <a href="#">Romance</a>
+                <a href="#">Thriller</a>
+                <a href="#">Sci-Fi</a>
+            </div>
+        </div>
+
     </nav>
 
-    <input
-    type="text"
-    class="search-box"
-    id="search"
-    placeholder="Search Movies...">
+    <div class="header-right">
+
+        <input type="text" id="searchInput"
+        placeholder="Search Movies...">
+
+        <div id="searchResults" class="search-results"></div>
+
+        <button onclick="toggleTheme()">☀</button>
+
+    </div>
 
 </header>
 
-<!-- HERO -->
-
-<section class="hero">
-
-    <div>
-        <h1>GOD OF MOVIES</h1>
-
-        <p>
-            ENTER THE WORLD OF UNLIMITED ENTERTAINMENT.
-        </p>
-
-        <button class="hero-btn"
-        onclick="document.getElementById('movies').scrollIntoView()">
-            EXPLORE NOW
-        </button>
-    </div>
-
-</section>
-
 <!-- TRENDING -->
 
-<div class="movie">
-<img src="spiderman.jpg">
-<h3>SPIDER MAN BRAND NEW DAY</h3>
-<a href="https://loadedfiles.net/262263e5113c730d/Spider.Man.Brand.New.Day.2026.540p.X265.AAC.[9jaRocks.Com].mkv">DOWNLOAD</a>
-</div>
+<section class="section" id="trending">
 
-<div class="movie-card">
+    <h2>🔥 TRENDING NOW</h2>
 
-    <img src="https://image.tmdb.org/t/p/w500/">
+    <div class="<div class="movie-card">
+
+    <img src="spiderman.jpg" alt="Spider-Man">
 
     <h3>SPIDER-MAN: BRAND NEW DAY</h3>
 
-    <p>2026 | ACTION | ADVENTURE</p>
+    <p>Action | Adventure | Sci-Fi | 2026</p>
 
-    <a href="https://www.sonypictures.com/"
-       target="_blank"
-       class="download-btn">
-       MORE DETAILS
+    <a href="https://loadedfiles.net/262263e5113c730d/Spider.Man.Brand.New.Day.2026.540p.X265.AAC.[9jaRocks.Com].mkv"
+       class="download-btn"
+       target="_blank">
+       ⬇ DOWNLOAD
     </a>
 
-</div>
-<section class="section" id="trending">
+</div>">
 
-    <h2>🔥 TRENDING MOVIES</h2>
-
-    <div class="movie-container">
+       
 
         <div class="movie-card">
-
-            <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg">
-
-            <h3>Oppenheimer</h3>
-
-            <p>2023 | IMAX</p>
-
-            <a href="downloads/oppenheimer.mp4"
-            class="download-btn" download>
-                ⬇ DOWNLOAD
-            </a>
-
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Avengers">
+            <h3>Avengers</h3>
+            <p>Action | Adventure</p>
+            <button onclick="showDetails('Avengers')">DETAILS</button>
+             <a href="YOUR-LEGAL-DOWNLOAD-LINK"
+       class="download-btn"
+       target="_blank">
+       ⬇ DOWNLOAD
+    </a>
         </div>
 
         <div class="movie-card">
-
-            <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg">
-
-            <h3>Dune</h3>
-
-            <p>2021 | Sci-Fi</p>
-
-            <a href="downloads/dune.mp4"
-            class="download-btn" download>
-                ⬇ DOWNLOAD
-            </a>
-
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Batman">
+            <h3>The Batman</h3>
+            <p>Action | 2022</p>
+            <button onclick="showDetails('The Batman')">DETAILS</button>
+             <a href="YOUR-LEGAL-DOWNLOAD-LINK"
+       class="download-btn"
+       target="_blank">
+       ⬇ DOWNLOAD
+    </a>
         </div>
 
     </div>
 
 </section>
 
-<!-- LATEST MOVIES -->
+
+<!-- MOVIES -->
 
 <section class="section" id="movies">
 
@@ -357,43 +178,165 @@ footer h2 {
     <div class="movie-container">
 
         <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Oppenheimer">
+            <h3>Oppenheimer</h3>
+            <p>2023 | Drama</p>
+            <button onclick="showDetails('Oppenheimer')">DETAILS</button>
+        </div>
 
-            <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg">
-
+        <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Interstellar">
             <h3>Interstellar</h3>
+            <p>2014 | Sci-Fi</p>
+            <button onclick="showDetails('Interstellar')">DETAILS</button>
+        </div>
 
-            <p>2014 | Adventure</p>
-
-            <a href="downloads/interstellar.mp4"
-            class="download-btn" download>
-                ⬇ DOWNLOAD
-            </a>
-
+        <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Joker">
+            <h3>Joker</h3>
+            <p>2019 | Thriller</p>
+            <button onclick="showDetails('Joker')">DETAILS</button>
         </div>
 
     </div>
 
 </section>
-<!-- SERIES -->
+
+<!-- TV SERIES -->
 
 <section class="section" id="series">
 
     <h2>📺 TV SERIES</h2>
 
-    <p>DISCOVER YOUR FAVORITE SERIES.</p>
+    <div class="movie-container">
+
+        <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Stranger+Things">
+            <h3>Stranger Things</h3>
+            <p>TV Series</p>
+           <a href="stranger.html">
+    <button>DETAILS</button>
+</a>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Wednesday">
+            <h3>Wednesday</h3>
+            <p>TV Series</p>
+           <a href="stranger.html">
+    <button>DETAILS</button>
+</a>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Dark">
+            <h3>Dark</h3>
+            <p>TV Series</p>
+            <a href="stranger.html">
+    <button>DETAILS</button>
+</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ANIME -->
+
+<section class="section" id="anime">
+
+    <h2>⚡ ANIME WORLD</h2>
 
     <div class="movie-container">
 
         <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Naruto">
+            <h3>Naruto</h3>
+            <p>Anime</p>
+            <button onclick="showDetails('Naruto')">DETAILS</button>
+        </div>
 
-            <a href="series.html?name=stranger">
+        <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=One+Piece">
+            <h3>One Piece</h3>
+            <p>Anime</p>
+            <button onclick="showDetails('One Piece')">DETAILS</button>
+        </div>
 
-                <img src="https://image.tmdb.org/t/p/w500/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg">
+        <div class="movie-card">
+            <img src="https://placehold.co/300x450/111111/ffcc55?text=Demon+Slayer">
+            <h3>Demon Slayer</h3>
+            <p>Anime</p>
+            <button onclick="showDetails('Demon Slayer')">DETAILS</button>
+        </div>
 
-                <h3>STRANGER THINGS</h3>
+    </div>
 
-                <p>TV SERIES | 2016</p>
+<!-- ALL MOVIES SECTION -->
 
+<section class="movie-section">
+
+    <h2>🎬 ALL MOVIES</h2>
+
+    <div class="<div class="movie-card">
+
+    <img src="spiderman.jpg">
+
+    <h3>SPIDER-MAN: BRAND NEW DAY</h3>
+
+    <p>Action | Adventure | Sci-Fi | 2026</p>
+
+    <a href="https://loadedfiles.net/262263e5113c730d/Spider.Man.Brand.New.Day.2026.540p.X265.AAC.[9jaRocks.Com].mkv" class="download-btn">
+        ⬇ DOWNLOAD
+    </a>
+
+</div>"
+        <!-- MOVIE 1 -->
+        <div class="movie-card">
+
+            <img src="images/movie1.jpg">
+
+            <h3>Movie Name 1</h3>
+
+            <p>Action | 2026</p>
+
+            <a href="YOUR-LEGAL-DOWNLOAD-LINK"
+               class="download-btn">
+               ⬇ DOWNLOAD
+            </a>
+
+        </div>
+
+
+        <!-- MOVIE 2 -->
+        <div class="movie-card">
+
+            <img src="images/movie2.jpg">
+
+            <h3>Movie Name 2</h3>
+
+            <p>Adventure | 2026</p>
+
+            <a href="YOUR-LEGAL-DOWNLOAD-LINK"
+               class="download-btn">
+               ⬇ DOWNLOAD
+            </a>
+
+        </div>
+
+
+        <!-- MOVIE 3 -->
+        <div class="movie-card">
+
+            <img src="images/movie3.jpg">
+
+            <h3>Movie Name 3</h3>
+
+            <p>Comedy | 2025</p>
+
+            <a href="YOUR-LEGAL-DOWNLOAD-LINK"
+               class="download-btn">
+               ⬇ DOWNLOAD
             </a>
 
         </div>
@@ -401,40 +344,89 @@ footer h2 {
     </div>
 
 </section>
+
+</section>
+
+
+<!-- CATEGORIES -->
+
+<section class="section" id="categories">
+
+    <h2>🎭 MOVIE CATEGORIES</h2>
+
+    <div class="category-container">
+
+        <button onclick="filterCategory('Action')">ACTION</button>
+        <button onclick="filterCategory('Adventure')">ADVENTURE</button>
+        <button onclick="filterCategory('Comedy')">COMEDY</button>
+        <button onclick="filterCategory('Horror')">HORROR</button>
+        <button onclick="filterCategory('Romance')">ROMANCE</button>
+        <button onclick="filterCategory('Sci-Fi')">SCI-FI</button>
+        <button onclick="filterCategory('Thriller')">THRILLER</button>
+        <button onclick="filterCategory('Fantasy')">FANTASY</button>
+
+    </div>
+
+</section>
+
+
+<!-- DETAILS POPUP -->
+
+<div id="detailsBox" class="details-box">
+
+    <div class="details-content">
+
+        <button class="close-btn" onclick="closeDetails()">✖</button>
+
+        <h2 id="detailsTitle"></h2>
+
+        <p>
+        Welcome to GOD OF MOVIES.
+        Movie information will appear here.
+        </p>
+  <!-- DOWNLOAD BUTTON -->
+        <a href="YOUR-LEGAL-DOWNLOAD-LINK"
+           class="download-btn"
+           target="_blank">
+           ⬇ DOWNLOAD MOVIE
+        </a>
+
+        <br><br>
+
+        <button onclick="closeDetails()">CLOSE</button>
+
+    </div>
+
+</div>
+        <button onclick="closeDetails()">CLOSE</button>
+
+    </div>
+
+</div>
+
+
 <!-- FOOTER -->
 
 <footer>
 
     <h2>GOD OF MOVIES</h2>
 
-    <p>YOUR WORLD OF ENTERTAINMENT</p>
+    <p>YOUR ULTIMATE ENTERTAINMENT WORLD</p>
 
-    <p>© 2026 GOD OF MOVIES</p>
+    <div class="footer-links">
+        <a href="#home">HOME</a>
+        <a href="#movies">MOVIES</a>
+        <a href="#series">SERIES</a>
+        <a href="#anime">ANIME</a>
+    </div>
+
+    <p>© 2026 GOD OF MOVIES. ALL RIGHTS RESERVED.</p>
 
 </footer>
 
-<script>
 
-const search = document.getElementById("search");
-
-search.addEventListener("input", function() {
-
-    let value = search.value.toLowerCase();
-
-    document.querySelectorAll(".movie-card")
-    .forEach(movie => {
-
-        let title = movie.querySelector("h3")
-        .textContent.toLowerCase();
-
-        movie.style.display =
-        title.includes(value) ? "block" : "none";
-
-    });
-
-});
-
-</script>
+<script src="script.js"></script>
 
 </body>
+
 </html>
